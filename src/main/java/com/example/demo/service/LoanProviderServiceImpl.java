@@ -9,7 +9,6 @@ import org.springframework.stereotype.Service;
 import com.example.demo.beans.LoanProviderAuthority;
 import com.example.demo.beans.LoanProviderBean;
 import com.example.demo.beans.LoanProviderProfilePickBean;
-import com.example.demo.beans.ProfilePickBean;
 import com.example.demo.repository.LoanProviderRepository;
 
 @Service
