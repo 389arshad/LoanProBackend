@@ -23,7 +23,7 @@ import com.example.demo.entrtPoinClass.JwtTokenEntryPoint;
 import com.example.demo.filter.LoanSeekerAuthFilter;
 import com.example.demo.util.ApiHolderClass;
 
-@Profile("prod")
+@Profile("production")
 @Configuration
 public class SecurityConfigurationForProduction {
 	@Autowired
